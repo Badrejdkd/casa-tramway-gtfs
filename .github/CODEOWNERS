@@ -1,0 +1,7 @@
+# Remplacer chaque nom par le vrai compte GitHub, puis retirer le # en début de ligne.
+# /server/              @compte-a
+# /shared/              @compte-a
+# /src/api/             @compte-a
+# /src/features/stops/  @compte-b
+# /src/features/map/    @compte-c
+# /src/features/lines/  @compte-d
