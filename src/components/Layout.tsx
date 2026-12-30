@@ -120,6 +120,23 @@ export function Layout() {
               </svg>
               <span>Carte</span>
             </NavLink>
+
+            <NavLink to="/lignes" className="nav-link" onClick={() => setMenuOpen(false)}>
+              <svg
+                viewBox="0 0 24 24"
+                width="16"
+                height="16"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M4 20V10M12 20V4M20 20v-7" />
+              </svg>
+              <span>Lignes</span>
+            </NavLink>
           </nav>
         </div>
       </header>
