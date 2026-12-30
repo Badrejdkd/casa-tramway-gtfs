@@ -1,0 +1,191 @@
+/* Styles du module D — reprend les variables du thème de l'accueil. */
+
+.lines-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.lines-title,
+.lines-subtitle {
+  margin: 0;
+  color: var(--color-navy-900);
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.lines-title {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.lines-subtitle {
+  font-size: 1.1rem;
+}
+
+.lines-intro,
+.lines-note {
+  margin: 0.35rem 0 0;
+  color: var(--color-text-secondary);
+}
+
+.lines-note {
+  font-size: 0.85rem;
+}
+
+.lines-header,
+.lines-filters,
+.lines-choices {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.lines-filters {
+  gap: 0.75rem 1.5rem;
+}
+
+.lines-link {
+  color: var(--color-accent-hover);
+  font-weight: 600;
+}
+
+.lines-choice {
+  min-height: 2.5rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+.lines-choice[aria-pressed='true'] {
+  background: var(--color-navy-900);
+  border-color: var(--color-navy-900);
+  color: #ffffff;
+}
+
+.lines-panel,
+.lines-state {
+  min-width: 0;
+  margin: 0;
+  padding: 1.1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.lines-panel > * + * {
+  margin-top: 0.85rem;
+}
+
+.lines-state-error {
+  background: var(--color-danger-bg);
+  border-color: var(--color-danger-border);
+  color: var(--color-danger-text);
+}
+
+.lines-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1.25rem;
+}
+
+.lines-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 0;
+}
+
+.lines-stats dd {
+  margin: 0;
+}
+
+@media (min-width: 900px) {
+  .lines-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lines-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.lines-stops {
+  padding-left: 1.75rem;
+}
+
+.lines-stops li {
+  padding-block: 0.35rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.lines-stops li span {
+  float: right;
+  color: var(--color-text-secondary);
+}
+
+.lines-field {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+.lines-field select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.lines-scroll {
+  overflow-x: auto;
+}
+
+.lines-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.lines-table caption {
+  padding-block: 0.5rem;
+  text-align: left;
+  color: var(--color-text-secondary);
+}
+
+.lines-table th,
+.lines-table td {
+  padding: 0.4rem 0.6rem;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.lines-timetable tbody th {
+  white-space: nowrap;
+}
+
+.lines-timetable td {
+  word-spacing: 0.5rem;
+}
+
+.lines-data summary {
+  cursor: pointer;
+  color: var(--color-accent-hover);
+  font-weight: 600;
+}
+
+.lines-legend {
+  color: var(--color-text);
+}
