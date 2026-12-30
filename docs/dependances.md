@@ -14,6 +14,7 @@ Ce contrôle a été fait **après** l'installation. Pour toute nouvelle dépend
 | [`react-dom`](https://www.npmjs.com/package/react-dom) | production | 19.3.1 | 2026-10-14 | MIT |
 | [`react-leaflet`](https://www.npmjs.com/package/react-leaflet) | production | 5.0.0 | 2024-12-14 | Hippocratic-2.1 |
 | [`react-router`](https://www.npmjs.com/package/react-router) | production | 8.5.5 | 2026-12-16 | MIT |
+| [`recharts`](https://www.npmjs.com/package/recharts) | production | 3.11.3 | 2026-11-29 | MIT |
 | [`@eslint/js`](https://www.npmjs.com/package/@eslint/js) | développement | 10.0.1 | 2026-02-06 | MIT |
 | [`@testing-library/dom`](https://www.npmjs.com/package/@testing-library/dom) | développement | 10.4.2 | 2026-09-13 | MIT |
 | [`@testing-library/jest-dom`](https://www.npmjs.com/package/@testing-library/jest-dom) | développement | 8.0.0 | 2026-11-19 | MIT |
