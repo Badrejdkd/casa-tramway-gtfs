@@ -60,5 +60,6 @@ React 19 + Vite, React Router, Express, TypeScript strict, Vitest + React Testin
 | Outil | Usage | Membre |
 | --- | --- | --- |
 | Navigateur intégré à Claude Code | Vérifier la page d'accueil en local | Badre Elmouden |
+| Navigateur intégré à Claude Code | Lire le sujet, vérifier les pages `/lignes` en local | Houssame Tachfine |
 
 À compléter par chaque membre (serveurs MCP, sous-agents, navigateur piloté).
